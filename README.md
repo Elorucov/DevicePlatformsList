@@ -15,7 +15,7 @@ The file is required for one of my projects that under in development yet, but a
 #### Root
 
 | Field              | Type         | Description                                                                                                         |
-+--------------------|--------------|---------------------------------------------------------------------------------------------------------------------|
+|--------------------|--------------|---------------------------------------------------------------------------------------------------------------------|
 | `version`          | `uint32`     | Version of the data. You must specify the editing date in the YYMMDD format. Example: `251103` means _03 nov. 2025_ |
 | `types`            | `Type[]`     | Array of [`Type`](#type) objects representing the device type.                                                      |
 | `platforms`        | `Platform[]` | Array of [`Platform`](#platform) objects.                                                                           |
@@ -23,7 +23,7 @@ The file is required for one of my projects that under in development yet, but a
 #### `Type`
 
 | Field         | Type         | Description                                                                                                              |
-+---------------|--------------|--------------------------------------------------------------------------------------------------------------------------|
+|---------------|--------------|--------------------------------------------------------------------------------------------------------------------------|
 | `id`          | `byte`       | ID of the object.                                                                                                        |
 | `name`        | `string`     | Name                                                                                                                     |
 
